@@ -1,4 +1,4 @@
-# Ledger Helper (Free Version)
+# Ledger Helper
 
 Take a photo of a ledger page, a receipt or a label, and hear it read out loud.
 
